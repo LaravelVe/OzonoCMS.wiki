@@ -6,7 +6,7 @@
 ## ¿Porqué Laravel?
 > Desarrollar aplicaciones usando Laravel es muy sencillo, fundamentalmente debido a su expresiva sintaxis, sus generadores de código, y su ORM incluido de paquete llamado Eloquent ORM, además de poseer una comunidad activa que cada día aporta a sus desarrollo y mantenimiento, creando así una excelente base para tu proyecto, Laravel usa el patrón MVC, cuyas siglas significan Modelo Vista Controlador, pueder ver su funcionamiento basico en el siguiente diagrama:
 
-![Diagrama Patrón MVC](https://66.media.tumblr.com/32df02307058b5463e39a78530becacd/tumblr_odnfhcn6Gi1tl028to1_1280.png)
+![Diagrama Patrón MVC](https://66.media.tumblr.com/f3b93ec311f287e2c548e3bd8075878e/tumblr_odnfotKWwG1tl028to1_1280.png)
 
 
 
