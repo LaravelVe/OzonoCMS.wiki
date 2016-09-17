@@ -9,9 +9,9 @@
 ![Diagrama Patrón MVC](https://67.media.tumblr.com/4621d7e0d7d4a55036ca578c152197cf/tumblr_odngqpB0061tl028to1_1280.png)
 
 
-
-
-## Requerimientos básicos:
+# ¿Cómo instalar Laravel?
+## Requerimientos básicos para instalar Laravel:
+> Antes de comenzar es importante tomar en cuenta que debes poder satisfacer los siguientes requerimientos, al momento de realizar la instalación de dependencias vía Composer, este determinará si tu sistema posee las características necesarias para su ejecución, en caso de tener algun error, este te avisará que necesitas activar/instalar para instalarlo de manera exitosa.
 
 * PHP >= 5.6.4
 * Extensión OpenSSL PHP 
@@ -19,6 +19,10 @@
 * Extensión Mbstring PHP
 * Extensión Tokenizer PHP
 * Composer (Es opcional en un servidor de producción).
+> Usando Composer: WIP
+> Crear Proyecto Laravel.
+
+
 
 
 
